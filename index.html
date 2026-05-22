@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="calculator-screen" id="result">
+        <div id="display" style="color: aliceblue;" class="display">0</div>
+
+        </div>
+            <div class="calculator-buttons">
+                <button  onclick="remove()"class="Button Button-special">AC</button>
+                <button class="Button Button-special">+/-</button>
+                <button onclick="uildel('%')"class="Button Button-special">%</button>
+                <button onclick="uildel('/')"class="Button Button-operator">/</button>
+                <button onclick="clickNumber(7)"class="Button">7</button>
+                <button onclick="clickNumber(8)"class="Button">8</button>
+                <button onclick="clickNumber(9)"class="Button">9</button>
+                <button onclick="uildel('*')"class="Button Button-operator">*</button>
+                <button onclick="clickNumber(4)"class="Button">4</button>
+                <button onclick="clickNumber(5)"class="Button">5</button>
+                <button onclick="clickNumber(6)"class="Button">6</button>
+                <button onclick="uildel('-')"class="Button Button-operator">-</button>
+                <button onclick="clickNumber(1)" class="Button">1</button>
+                <button onclick="clickNumber(2)"class="Button">2</button>
+                <button onclick="clickNumber(3)"class="Button">3</button>
+                <button onclick="uildel('+')"class="Button Button-operator">+</button>
+                <button onclick="clickNumber(0)"class="Button Button-zero" style="border-radius: 40px;">0</button>
+                <button class="Button">.</button>
+                <button onclick="tentsuu()"class="Button Button-operator">=</button>
+
+
+
+
+
+
+            </div>
+       
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+    height:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+.calculator{
+    width:400px;
+    background-color: black;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow:  0 0 20px rgba(0,0,0,0.2);
+
+}
+.display{
+        width:50px;
+        height: 10px;
+
+    
+}
+
+
+.calculator-screen{
+    height:100px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: #000000;
+    color:#fff;
+    font-size: 50px;
+
+}
+
+
+.calculator-buttons{
+    display:grid ;
+    grid-template-columns: repeat(4,1fr);
+    gap:10px;
+    padding: 20px;
+    background-color: #000000;
+}
+
+
+
+
+
+
+
+.Button{
+    height:70px;
+    background-color: #505050;
+    color:#fff;
+    font-size: 30px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.Button-special{
+        background-color: #d4d4d2;
+        color:#000000
+
+}
+
+.Button-operator{
+    background-color: orange;
+
+}
+
+.Button-zero{
+    grid-column: span 2;
+}
+
